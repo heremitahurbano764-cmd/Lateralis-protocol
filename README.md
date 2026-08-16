@@ -20,4 +20,4 @@ This document remains an open and neutral platform. All those who align with the
 
 “Veritas in medio est.”
 
-Hash: 00_01_Anthony_Eremita_Urbano_Ursa_2026_Lateralis
+Hash: 00_01_Anthony_Eremita_Urbano_Ursa_2026_Lateralis autor; "Antônio Carlos Cenez De Morais" 
